@@ -1,0 +1,22 @@
+Rule Engine Demo - Third-party open-source components
+
+This project does not bundle proprietary SDKs, paid UI components, stock images,
+or commercial fonts. Dependencies are downloaded from their official Maven or
+npm registries and remain governed by their respective upstream licenses.
+
+Backend
+- Spring Boot, Spring Framework, Jackson: Apache License 2.0
+- Caffeine: Apache License 2.0
+- Aviator: GNU Lesser General Public License v3.0 (LGPL-3.0)
+- H2 Database: Mozilla Public License 2.0 or Eclipse Public License 1.0
+- JUnit Jupiter: Eclipse Public License 2.0
+- Maven (build tool): Apache License 2.0
+
+Frontend
+- Vue.js, Pinia, Vite, Element Plus, vuedraggable, Sortable.js, lodash-es: MIT License
+- TypeScript: Apache License 2.0
+- @vitejs/plugin-vue: MIT License
+
+The demo source code is provided under the MIT License in the LICENSE file.
+Before redistributing production binaries, retain the upstream license notices
+included in the corresponding dependency packages.
